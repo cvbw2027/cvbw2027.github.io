@@ -1,0 +1,211 @@
+:root {
+  --blue-dark: #1e3a5f;
+  --blue-mid:  #2563eb;
+  --text:      #1f2937;
+  --text-muted:#6b7280;
+  --border:    #e5e7eb;
+  --bg-alt:    #f9fafb;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.65;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--blue-mid); }
+a:hover { text-decoration: underline; }
+
+/* ── Navigation ──────────────────────────────── */
+nav {
+  position: sticky;
+  top: 0;
+  background: var(--blue-dark);
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0,0,0,.25);
+}
+.nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-brand { color: #fff; font-weight: 700; font-size: .95rem; letter-spacing: .3px; white-space: nowrap; }
+.nav-brand:hover { text-decoration: none; }
+.nav-links { display: flex; gap: 1.25rem; }
+.nav-links a { color: rgba(255,255,255,.8); font-size: .82rem; white-space: nowrap; }
+.nav-links a:hover { color: #fff; text-decoration: none; }
+
+/* ── Hero ────────────────────────────────────── */
+.hero {
+  background: var(--blue-dark);
+  color: #fff;
+  padding: 2.5rem 1.5rem 2.25rem;
+  text-align: center;
+  border-bottom: 4px solid rgba(255,255,255,.12);
+}
+.hero-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1.75rem;
+  flex-wrap: wrap;
+}
+.hero-banner img { height: 52px; }
+.banner-divider {
+  width: 1px;
+  height: 42px;
+  background: rgba(255,255,255,.3);
+}
+.hero-cvbw {
+  font-size: 2.4rem;
+  font-weight: 800;
+  letter-spacing: 3px;
+  line-height: 1;
+}
+.hero-cvbw-sub {
+  font-size: .78rem;
+  letter-spacing: 1px;
+  opacity: .7;
+  margin-top: .2rem;
+  text-transform: uppercase;
+}
+.hero h1 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  line-height: 1.3;
+  max-width: 680px;
+  margin: 0 auto .5rem;
+}
+.hero .date {
+  font-size: .95rem;
+  opacity: .8;
+  margin-bottom: .5rem;
+}
+.hero .theme {
+  font-style: italic;
+  opacity: .85;
+  font-size: .9rem;
+}
+
+/* ── Layout ──────────────────────────────────── */
+.container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+section { padding: 3.25rem 0; border-bottom: 1px solid var(--border); }
+section:last-of-type { border-bottom: none; }
+
+h2 {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--blue-dark);
+  margin-bottom: 1.5rem;
+  padding-bottom: .35rem;
+  border-bottom: 3px solid var(--blue-dark);
+  display: inline-block;
+}
+h3 { font-size: 1.05rem; font-weight: 600; margin: 1.5rem 0 .4rem; color: var(--text); }
+p { margin-bottom: .9rem; }
+ul { margin: 0 0 1rem 1.4rem; }
+li { margin-bottom: .3rem; }
+em { font-style: italic; }
+strong { font-weight: 600; }
+
+/* ── Dates / schedule tables ─────────────────── */
+.dates-table,
+.schedule-table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .88rem; }
+
+.dates-table td { padding: .55rem 1rem; border: 1px solid var(--border); }
+.dates-table tr:nth-child(even) { background: var(--bg-alt); }
+.dates-table td:first-child { font-weight: 600; white-space: nowrap; color: var(--blue-dark); width: 165px; }
+
+.schedule-table thead th {
+  background: var(--blue-dark);
+  color: #fff;
+  padding: .55rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: .82rem;
+}
+.schedule-table td { padding: .55rem 1rem; border: 1px solid var(--border); vertical-align: top; }
+.schedule-table tr:nth-child(even) { background: var(--bg-alt); }
+.schedule-table td:first-child { white-space: nowrap; color: var(--text-muted); font-size: .8rem; width: 110px; }
+
+/* ── Speaker grid ────────────────────────────── */
+.speakers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 2rem;
+  margin-top: 1.25rem;
+}
+.speaker { text-align: center; }
+.speaker .avatar { width: 120px; height: 120px; font-size: 1.75rem; }
+.speaker .person-name { font-size: .95rem; }
+.speaker-title { font-size: .8rem; color: var(--blue-mid); margin-top: .15rem; line-height: 1.4; }
+.speaker-bio { font-size: .8rem; color: #4b5563; margin-top: .6rem; text-align: left; line-height: 1.5; }
+
+/* ── Organiser grid ──────────────────────────── */
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+  gap: 1.6rem;
+  margin-top: 1.25rem;
+}
+.person { text-align: center; }
+
+/* ── Shared avatar ───────────────────────────── */
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto .6rem;
+  background: #dbeafe;
+  color: var(--blue-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.avatar img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+
+.person-name  { font-weight: 600; font-size: .85rem; line-height: 1.3; }
+.person-aff   { font-size: .77rem; color: var(--text-muted); margin-top: .15rem; }
+.person-role  { font-size: .75rem; color: var(--blue-mid); margin-top: .1rem; }
+
+/* ── Contact ─────────────────────────────────── */
+.contact-block { margin-top: 1rem; }
+.contact-block p { margin-bottom: .5rem; font-size: .9rem; }
+
+/* ── Footer ──────────────────────────────────── */
+footer {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border);
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: .82rem;
+}
+footer a { color: var(--text-muted); }
+
+/* ── Responsive ──────────────────────────────── */
+@media (max-width: 720px) {
+  .nav-links { gap: .75rem; }
+  .nav-links a { font-size: .78rem; }
+  .hero h1 { font-size: 1.25rem; }
+  .hero-cvbw { font-size: 1.8rem; }
+  .speakers-grid { grid-template-columns: repeat(2, 1fr); }
+  .people-grid   { grid-template-columns: repeat(3, 1fr); }
+  .schedule-table { font-size: .78rem; }
+  .schedule-table td { padding: .4rem .5rem; }
+}
+@media (max-width: 480px) {
+  .nav-links { display: none; }
+  .people-grid { grid-template-columns: repeat(2, 1fr); }
+}

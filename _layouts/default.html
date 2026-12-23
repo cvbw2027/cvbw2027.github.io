@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">CVBW 2027</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#cfp">Call for Papers</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#organizers">Organizers</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-banner">
+    <img src="{{ '/assets/figs/cvpr-navbar-logo.svg' | relative_url }}" alt="CVPR 2027">
+    <div class="banner-divider"></div>
+    <div>
+      <div class="hero-cvbw">CVBW</div>
+      <div class="hero-cvbw-sub">Computer Vision for Biomechanics</div>
+    </div>
+  </div>
+  <h1>2nd Computer Vision for Biomechanics Workshop</h1>
+  <p class="date">June 20–25, 2027 &nbsp;·&nbsp; Seattle, WA &nbsp;·&nbsp; Half-day · In-person + Hybrid</p>
+  <p class="theme">"Biomechanics for all: from elite athletes to in-patient care"</p>
+</header>
+
+<main>
+  {{ content }}
+</main>
+
+<footer>
+  <p>CVBW 2027 &nbsp;·&nbsp; <a href="mailto:cvbw2027@gmail.com">cvbw2027@gmail.com</a> &nbsp;·&nbsp; 1st edition: <a href="https://cvbw2026.github.io">cvbw2026.github.io</a></p>
+</footer>
+
+</body>
+</html>

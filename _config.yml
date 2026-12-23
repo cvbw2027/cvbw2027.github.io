@@ -1,0 +1,10 @@
+title: Computer Vision for Biomechanics Workshop
+description: "CVBW @ CVPR 2027 · June 20–25, Seattle, WA"
+baseurl: ""
+url: "https://cvbw2027.github.io"
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-seo-tag
