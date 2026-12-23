@@ -172,7 +172,7 @@ Additional submission guidelines will be added mid January with the opening of t
   </div>
 
   <div class="person">
-    <div class="avatar">WX</div>
+    <div class="avatar"><img src="assets/figs/wenhui.jpg" alt="Wenhui Xiao"></div>
     <div class="person-name">Wenhui Xiao</div>
     <div class="person-aff">Queensland University of Technology</div>
   </div>
